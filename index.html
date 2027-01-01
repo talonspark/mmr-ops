@@ -4,15 +4,93 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MMR-Ops | Model Railroad Operations</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 4rem auto; padding: 0 1rem; line-height: 1.6; color: #1f2937; }
-    h1 { margin-bottom: 0.25rem; }
-    .tag { color: #6b7280; font-size: 0.95rem; margin-top: 0; }
-  </style>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+  />
+  <link rel="stylesheet" href="/assets/css/style.css" />
 </head>
 <body>
-  <h1>MMR-Ops</h1>
-  <p class="tag">Model Railroad Operations &amp; PDF Reports</p>
-  <p>Test deployment for Macho Grande to Eureka (MG&amp;E) operations, car cards, and printable manifests.</p>
+  <header class="container">
+    <nav>
+      <ul>
+        <li><strong>MMR-Ops</strong></li>
+      </ul>
+      <ul>
+        <li><a href="/mge/">MG&amp;E</a></li>
+        <li><a href="/obmr/">OBMR</a></li>
+        <li><a href="/future/">Future</a></li>
+      </ul>
+    </nav>
+    <hgroup>
+      <h1>MMR-Ops</h1>
+      <p>Model Railroad Operations &amp; PDF Reports</p>
+    </hgroup>
+  </header>
+
+  <main class="container">
+    <section>
+      <div class="grid">
+        <article>
+          <header>
+            <strong>Macho Grande to Eureka (MG&amp;E)</strong>
+            <br />
+            <small>Active</small>
+          </header>
+          <p>
+            4-cycle car card and waybill operations, switch lists, and
+            printable PDF manifests generated from the MG&amp;E SQLite database.
+          </p>
+          <footer>
+            <a href="/mge/" role="button">Open MG&amp;E Operations</a>
+          </footer>
+        </article>
+
+        <article>
+          <header>
+            <strong>Old Boise Model Railroad (OBMR)</strong>
+            <br />
+            <small>In Planning</small>
+          </header>
+          <p>
+            Upcoming industry-demand schema, car routing, and operational
+            documentation for the Old Boise Model Railroad layout.
+          </p>
+          <footer>
+            <a href="/obmr/" role="button" class="secondary outline">
+              View Planning Notes
+            </a>
+          </footer>
+        </article>
+
+        <article>
+          <header>
+            <strong>Future Layouts &amp; Modules</strong>
+            <br />
+            <small>Placeholder</small>
+          </header>
+          <p>
+            Reserved space for T-TRAK, Free-moN, and future modular operating
+            sessions and shared templates.
+          </p>
+          <footer>
+            <a href="/future/" role="button" class="secondary outline">
+              Explore Future
+            </a>
+          </footer>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <hr />
+    <p>
+      <small>
+        Questions or feedback? Contact
+        <strong>superintendentOperations</strong>.
+      </small>
+    </p>
+  </footer>
 </body>
 </html>
