@@ -1,0 +1,17 @@
+/* Make Pico.css grid cards equal height and pin buttons to the bottom */
+.grid article {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin-bottom: 0;
+}
+
+.grid article > footer {
+  margin-top: auto;
+}
+
+/* Optional: keep buttons full-width and uniform inside card footers */
+.grid article > footer a[role="button"] {
+  width: 100%;
+  text-align: center;
+}
